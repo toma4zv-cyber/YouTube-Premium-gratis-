@@ -1,0 +1,105 @@
+<resources>
+    <string name="app_name">Video Extra</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_explore">Explorar</string>
+    <string name="nav_library">Listas</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <string name="badge_featured">Destacado</string>
+    <string name="badge_live_api">API en vivo</string>
+    <string name="badge_curated">Curado</string>
+    <string name="badge_direct">Enlace directo</string>
+
+    <string name="home_continue_watching">Vistos recientemente</string>
+    <string name="home_recommended">Recomendados para ti</string>
+    <string name="home_play_now">Reproducir ahora</string>
+    <string name="home_no_videos_category">No hay videos en esta categoría todavía.</string>
+
+    <string name="category_all">Todos</string>
+    <string name="category_animation">Animación</string>
+    <string name="category_cinema">Cine</string>
+    <string name="category_science">Ciencia</string>
+    <string name="category_music">Música</string>
+    <string name="category_nature">Naturaleza</string>
+    <string name="category_talks">Charlas</string>
+
+    <string name="explore_title">Explorar</string>
+    <string name="explore_search_hint">Busca videos o pega un enlace de YouTube</string>
+    <string name="explore_direct_play_title">Reproducir enlace de YouTube</string>
+    <string name="explore_direct_play_desc">Detectamos el ID %1$s. Toca para abrirlo en el reproductor integrado.</string>
+    <string name="explore_play_button">Reproducir</string>
+    <string name="explore_search_youtube">Buscar \"%1$s\" en YouTube</string>
+    <string name="explore_topics_title">Explorar por tema</string>
+    <string name="explore_results_title">Resultados</string>
+    <string name="explore_no_results">No encontramos coincidencias locales. Puedes pegar un enlace directo de YouTube o buscarlo en YouTube.</string>
+    <string name="explore_api_hint">Mostrando catálogo verificado + reproducción directa por enlace. Configura YOUTUBE_API_KEY en Secrets para activar búsqueda global en vivo.</string>
+    <string name="explore_api_active">Conectado a YouTube Data API v3 en vivo.</string>
+    <string name="explore_api_error">No se pudo conectar a YouTube API. Mostrando resultados locales.</string>
+
+    <string name="library_title">Tu Biblioteca</string>
+    <string name="library_tab_watch_later">Ver más tarde</string>
+    <string name="library_tab_favorites">Favoritos</string>
+    <string name="library_tab_history">Historial</string>
+    <string name="library_tab_playlists">Mis listas</string>
+    <string name="library_empty_watch_later">Tu lista de Ver más tarde está vacía. Guarda videos para disfrutarlos cuando quieras.</string>
+    <string name="library_empty_favorites">Aún no has marcado videos como favoritos. Toca el corazón en cualquier video.</string>
+    <string name="library_empty_history">Aquí aparecerán los videos que reproduzcas.</string>
+    <string name="library_empty_playlists">Crea tu primera lista personalizada para organizar tus videos favoritos.</string>
+    <string name="library_clear_history">Limpiar</string>
+    <string name="library_clear_history_title">¿Limpiar historial?</string>
+    <string name="library_clear_history_body">Se eliminarán todos los videos registrados en tu historial local.</string>
+    <string name="library_new_playlist">Nueva lista</string>
+    <string name="library_playlist_name_hint">Nombre de la lista (ej. Noche de cine)</string>
+    <string name="library_create">Crear</string>
+    <string name="library_cancel">Cancelar</string>
+    <string name="library_delete">Eliminar</string>
+    <string name="library_delete_playlist_title">¿Eliminar esta lista?</string>
+    <string name="library_delete_playlist_body">Se borrará la lista \"%1$s\" de este dispositivo.</string>
+    <string name="library_playlist_count">%1$d videos</string>
+    <string name="library_playlist_empty_videos">Esta lista aún no tiene videos. Añádelos desde el reproductor.</string>
+
+    <string name="player_like">Me gusta</string>
+    <string name="player_liked">Te gusta</string>
+    <string name="player_watch_later">Más tarde</string>
+    <string name="player_saved">Guardado</string>
+    <string name="player_add_to_list">Listas</string>
+    <string name="player_share">Compartir</string>
+    <string name="player_open_youtube">Abrir en YouTube</string>
+    <string name="player_related">Videos relacionados</string>
+    <string name="player_description_show">Ver descripción</string>
+    <string name="player_description_hide">Ocultar descripción</string>
+    <string name="player_embed_notice">Reproductor oficial integrado de YouTube. Si un video restringe la inserción, ábrelo directamente en YouTube.</string>
+    <string name="player_loading">Cargando reproductor…</string>
+    <string name="player_error_title">No se pudo cargar el video integrado</string>
+    <string name="player_error_body">Verifica tu conexión o ábrelo directamente en la app de YouTube.</string>
+    <string name="player_retry">Reintentar</string>
+    <string name="player_choose_playlist">Guardar en lista</string>
+    <string name="player_minimize">Minimizar reproductor</string>
+    <string name="player_close">Cerrar</string>
+
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_appearance_section">Apariencia y reproducción</string>
+    <string name="settings_dark_theme">Tema oscuro cine</string>
+    <string name="settings_dark_theme_desc">Fondo obsidiana para destacar las miniaturas</string>
+    <string name="settings_autoplay">Reproducción automática</string>
+    <string name="settings_autoplay_desc">Iniciar videos inmediatamente al abrir el reproductor</string>
+    <string name="settings_hd_thumbnails">Miniaturas en alta calidad</string>
+    <string name="settings_hd_thumbnails_desc">Desactiva para ahorrar datos móviles</string>
+    <string name="settings_api_section">Conexión con YouTube</string>
+    <string name="settings_api_connected">Búsqueda global activa</string>
+    <string name="settings_api_connected_desc">YouTube Data API v3 está configurada mediante Secrets.</string>
+    <string name="settings_api_offline">Modo curado + enlace directo</string>
+    <string name="settings_api_offline_desc">Puedes reproducir cualquier enlace público de YouTube. Para búsqueda global en vivo, añade YOUTUBE_API_KEY en el panel Secrets.</string>
+    <string name="settings_about_section">Acerca de Video Extra</string>
+    <string name="settings_about_body">Video Extra utiliza únicamente el reproductor integrado oficial de YouTube y funciones locales para organizar tus listas, favoritos e historial. Respeta las políticas de YouTube y los anuncios de los creadores: no omite YouTube Premium, no bloquea anuncios ni descarga videos protegidos.</string>
+    <string name="settings_open_youtube_app">Ir a YouTube</string>
+    <string name="settings_version">Versión %1$s</string>
+
+    <string name="cd_search">Buscar videos</string>
+    <string name="cd_clear_search">Limpiar búsqueda</string>
+    <string name="cd_back">Volver</string>
+    <string name="cd_more_options">Opciones de video</string>
+    <string name="cd_play_video">Reproducir %1$s</string>
+    <string name="cd_hero_art">Fondo decorativo de Video Extra</string>
+    <string name="cd_empty_library">Ilustración de biblioteca vacía</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Video Extra",
+  "description": "Reproductor y organizador de videos públicos de YouTube con listas locales, historial y búsqueda integrada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
